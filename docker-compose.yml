@@ -1,0 +1,48 @@
+# Assistant téléconseillers: PostgreSQL (pgvector) + API FastAPI + interface React.
+#   cp .env.example .env   # set COHERE_API_KEY (or LLM_PROVIDER=fake to run offline)
+#   docker compose up -d --build
+#   -> http://localhost:3000  (superviseur@lumio.example / superviseur)
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18-trixie
+    container_name: rag-db
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+      POSTGRES_DB: rag
+    ports:
+      - "5434:5432"
+    volumes:
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d rag"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./backend
+    container_name: rag-api
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://rag:rag@db:5432/rag
+      SEED_KB_DIR: /kb
+    volumes:
+      - ./kb:/kb:ro
+    ports:
+      - "8000:8000"
+
+  web:
+    build: ./frontend
+    container_name: rag-web
+    depends_on:
+      - api
+    ports:
+      - "3000:80"
+
+volumes:
+  db-data:

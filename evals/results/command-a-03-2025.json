@@ -1,0 +1,4213 @@
+[
+  {
+    "id": "f01",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "parrainage",
+      "offres-fibre",
+      "offres-box-4g-adsl"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La Fibre Max coûte 19,99 € par mois pendant les 6 premiers mois pour les nouveaux clients, puis 34,99 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 985
+  },
+  {
+    "id": "f02",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "parrainage",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Les frais de mise en service sont de 39 €, facturés sur la première facture, sauf pour l'offre Fibre Ultra, où ils sont offerts [1]. Le raccordement est gratuit si le logement est déjà raccordable [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3001
+  },
+  {
+    "id": "f03",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "parrainage",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le débit montant pour l'offre Fibre Ultra est de 1 Gb/s [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 13,
+    "generation_ms": 2644
+  },
+  {
+    "id": "f04",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "facture-comprendre",
+      "gestes-commerciaux",
+      "moyens-paiement",
+      "retard-paiement",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La facture est prélevée le 10 du mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "facture-comprendre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 2885
+  },
+  {
+    "id": "f05",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "retard-paiement",
+      "retard-paiement",
+      "gestes-commerciaux",
+      "intervention-technicien",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Des frais de rejet de 7,50 € [1] sont ajoutés à la prochaine facture du client.",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retard-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3075
+  },
+  {
+    "id": "f06",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "gestes-commerciaux",
+      "retard-paiement",
+      "reclamations-escalade",
+      "gestes-commerciaux",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Votre plafond de geste commercial en tant que conseiller est de 15 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "gestes-commerciaux"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3004
+  },
+  {
+    "id": "f07",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "intervention-technicien",
+      "demenagement",
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le délai pour avoir un technicien sur une ligne ADSL est de 72 heures ouvrées [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3091
+  },
+  {
+    "id": "f08",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "portabilite",
+      "demenagement",
+      "resiliation",
+      "portabilite",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le numéro est transféré en **3 jours ouvrés** après l'activation de la SIM Lumio [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "portabilite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2876
+  },
+  {
+    "id": "f09",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "portabilite",
+      "portabilite",
+      "verification-identite",
+      "reclamations-escalade",
+      "hors-forfait"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit appeler le **3179** depuis sa ligne actuelle pour obtenir son RIO [2]. Il peut aussi le trouver dans son espace client [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "portabilite",
+      "portabilite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3278
+  },
+  {
+    "id": "f10",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "resiliation",
+      "resiliation-motif-legitime",
+      "equipement-box",
+      "retractation",
+      "equipement-box"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La pénalité pour non-restitution de la box après résiliation est de 150 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 2,
+    "generation_ms": 2794
+  },
+  {
+    "id": "f11",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "options-tv",
+      "offres-mobile",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le Pack Sport coûte 14,99 € par mois [1]. Il est sans engagement et résiliable à tout moment.",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "options-tv"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3030
+  },
+  {
+    "id": "f12",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "retractation",
+      "resiliation",
+      "demenagement",
+      "retard-paiement",
+      "retractation"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client dispose de 14 jours pour se rétracter après une souscription à distance [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retractation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 2919
+  },
+  {
+    "id": "f13",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "international-roaming",
+      "offres-mobile",
+      "sim-perdue-volee",
+      "retard-paiement",
+      "international-roaming"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Une minute d'appel passée depuis le Maroc coûte 0,50 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "international-roaming"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 7,
+    "generation_ms": 2965
+  },
+  {
+    "id": "f14",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "hors-forfait",
+      "offres-mobile",
+      "hors-forfait",
+      "panne-collective",
+      "hors-forfait"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client reçoit la première alerte à 80 % de son enveloppe data [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "hors-forfait"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 2,
+    "generation_ms": 3319
+  },
+  {
+    "id": "f15",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "parrainage",
+      "parrainage",
+      "parrainage",
+      "gestes-commerciaux",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Un parrainage rapporte **50 €** au parrain sous forme d'avoir [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "parrainage"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 2,
+    "generation_ms": 2729
+  },
+  {
+    "id": "f16",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-mobile",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le prix du forfait Lumio 100 Go est de 14,99 € par mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3015
+  },
+  {
+    "id": "f17",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "accueil-qualite",
+      "reclamations-escalade",
+      "accueil-qualite",
+      "intervention-technicien",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La durée moyenne de traitement d'appel visée est de 6 minutes [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "accueil-qualite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 2897
+  },
+  {
+    "id": "f18",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "reclamations-escalade",
+      "verification-identite",
+      "reclamations-escalade",
+      "panne-collective",
+      "sim-perdue-volee"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le format d'un numéro de réclamation est **REC-AAAA-XXXXXX** [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "reclamations-escalade"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 7,
+    "generation_ms": 3005
+  },
+  {
+    "id": "f19",
+    "type": "fact",
+    "mode": "vector",
+    "retrieved": [
+      "verification-identite",
+      "verification-identite",
+      "verification-identite",
+      "verification-identite",
+      "accueil-qualite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Pour identifier l'appelant, vérifiez **deux éléments** parmi les suivants : date de naissance, adresse de facturation, 4 derniers chiffres de l'IBAN, montant de la dernière facture [1]. N'oubliez pas de ne jamais demander le mot de passe de l'espace client ni un code de carte bancaire [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "verification-identite",
+      "verification-identite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3689
+  },
+  {
+    "id": "p01",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "facture-comprendre",
+      "facture-comprendre",
+      "retractation",
+      "hors-forfait",
+      "reclamations-escalade"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La première facture est souvent plus élevée car elle inclut les frais de mise en service et l'abonnement au prorata des jours entre l'activation et la fin du mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "facture-comprendre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 2,
+    "generation_ms": 2485
+  },
+  {
+    "id": "p02",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "En cas de vol, une nouvelle carte SIM est **gratuite** sur présentation du récépissé de dépôt de plainte [1]. Sinon, elle coûte **10 €** [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "sim-perdue-volee"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3254
+  },
+  {
+    "id": "p03",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "panne-internet-diagnostic",
+      "panne-internet-diagnostic",
+      "offres-mobile",
+      "intervention-technicien",
+      "offres-box-4g-adsl"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Commencez par vérifier dans l'outil de supervision s'il existe un incident collectif sur la zone (code postal) [1]. Si c'est le cas, informez le client et ne pas ouvrir de ticket individuel [1]. Sinon, demandez au client de vérifier les voyants de la box : le voyant « Fibre » doit être blanc fixe [1]. Si le voyant est rouge clignotant, cela signifie que le signal fibre est absent [1]. Ensuite, faites redémarrer la box (bouton à l'arrière, attendre 5 minutes) [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-internet-diagnostic"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 4136
+  },
+  {
+    "id": "p04",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "resiliation",
+      "demenagement",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-fibre"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": "Si le client résilie son contrat fibre pendant la période d'engagement de 12 mois, il doit payer les mensualités restantes jusqu'à la fin de l'engagement [1]. Les frais de résiliation ne sont pas mentionnés dans les sources, mais il semble que le client doive payer les mensualités restantes. \n\nJe ne trouve pas cette information dans la base de connaissances concernant des frais supplémentaires spécifiques pour un déménagement à l'étranger. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": true,
+    "correct": false,
+    "missing": [
+      "justificatif"
+    ],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 0.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2926
+  },
+  {
+    "id": "p05",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "moyens-paiement",
+      "retard-paiement",
+      "moyens-paiement",
+      "verification-identite",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Les chèques ne sont pas acceptés comme moyen de paiement [1]. Proposez-lui le prélèvement automatique, la carte bancaire ou le virement en cas d'impayé [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "moyens-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 6,
+    "generation_ms": 1842
+  },
+  {
+    "id": "p06",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "panne-collective",
+      "panne-collective",
+      "demenagement",
+      "intervention-technicien",
+      "panne-internet-diagnostic"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client sera automatiquement indemnisé d'un jour d'abonnement offert par jour d'interruption si la panne dépasse 24 heures [1]. Aucune démarche n'est nécessaire de sa part [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-collective"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3093
+  },
+  {
+    "id": "p07",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "moyens-paiement",
+      "verification-identite",
+      "changement-offre",
+      "changement-offre",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le nouveau RIB sera pris en compte pour le prélèvement suivant si la modification est faite au moins 5 jours avant la date de prélèvement [1]. Sinon, l'ancien compte sera encore prélevé une fois [1]. De plus, pour valider ce changement, un code à usage unique sera envoyé par SMS au numéro de contact du dossier [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "moyens-paiement",
+      "verification-identite"
+    ],
+    "citation_precision": 0.5,
+    "retrieval_ms": 6,
+    "generation_ms": 3586
+  },
+  {
+    "id": "p08",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "changement-offre",
+      "offres-fibre",
+      "offres-fibre",
+      "demenagement",
+      "offres-box-4g-adsl"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Si la cliente est abonnée à l'offre Fibre Max depuis plus de 6 mois [1], elle peut descendre en gamme vers l'offre Fibre Essentielle. Le changement prendra effet à la prochaine date de facturation [1].\n\nL'offre Fibre Essentielle est à 24,99 € par mois [3], contre 34,99 € pour Fibre Max [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "changement-offre",
+      "offres-fibre"
+    ],
+    "citation_precision": 0.5,
+    "retrieval_ms": 3,
+    "generation_ms": 3113
+  },
+  {
+    "id": "p09",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "panne-internet-diagnostic",
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "panne-internet-diagnostic",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Non, dans ce cas, le problème vient probablement du réseau domestique du client [1]. Conseillez-lui de changer le canal Wi-Fi ou d'utiliser la bande 5 GHz [1]. Pas d'intervention technicien nécessaire [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-internet-diagnostic"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 2307
+  },
+  {
+    "id": "p10",
+    "type": "paraphrase",
+    "mode": "vector",
+    "retrieved": [
+      "demenagement",
+      "offres-box-4g-adsl",
+      "resiliation",
+      "resiliation-motif-legitime",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.25,
+    "answer": "Oui, c'est possible. Le client peut résilier sans frais s'il fournit un justificatif de perte d'emploi (licenciement) [4].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation-motif-legitime"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 2,
+    "generation_ms": 3023
+  },
+  {
+    "id": "m01",
+    "type": "multi",
+    "mode": "vector",
+    "retrieved": [
+      "offres-mobile",
+      "offres-fibre",
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "parrainage"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client bénéficie d'une remise de 5 € par mois sur chaque forfait mobile, dans la limite de 4 lignes [1]. Le prix mensuel du forfait Lumio 100 Go est de 14,99 € [3]. Avec la remise, il paie donc 9,99 € par mois pour chaque forfait [1,3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile",
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 2,
+    "generation_ms": 3368
+  },
+  {
+    "id": "m02",
+    "type": "multi",
+    "mode": "vector",
+    "retrieved": [
+      "demenagement",
+      "demenagement",
+      "intervention-technicien",
+      "resiliation-motif-legitime",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client peut résilier sans frais [1,4] sur présentation d'un justificatif de domicile [1]. Il doit emporter sa box [2], qui n'est pas échangée lors du déménagement [2].",
+    "answerable": true,
+    "correct": false,
+    "missing": [
+      "rendre | renvoy | restitu"
+    ],
+    "cited": [
+      "demenagement",
+      "demenagement",
+      "resiliation-motif-legitime"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 2567
+  },
+  {
+    "id": "m03",
+    "type": "multi",
+    "mode": "vector",
+    "retrieved": [
+      "demenagement",
+      "parrainage",
+      "offres-fibre",
+      "changement-offre",
+      "offres-box-4g-adsl"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": false,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 7,
+    "generation_ms": 2906
+  },
+  {
+    "id": "m04",
+    "type": "multi",
+    "mode": "vector",
+    "retrieved": [
+      "intervention-technicien",
+      "intervention-technicien",
+      "gestes-commerciaux",
+      "gestes-commerciaux",
+      "equipement-box"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit payer un forfait de déplacement de 79 € [1]. En tant que conseiller, vous pouvez accorder un geste commercial sous forme d'avoir sur la prochaine facture jusqu'à 15 € [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien",
+      "gestes-commerciaux"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 9,
+    "generation_ms": 2999
+  },
+  {
+    "id": "m05",
+    "type": "multi",
+    "mode": "vector",
+    "retrieved": [
+      "retard-paiement",
+      "retard-paiement",
+      "moyens-paiement",
+      "gestes-commerciaux",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Vous pouvez proposer un échéancier en 3 fois sans frais [2], car le montant dû dépasse 60 € [2]. Les frais de rejet de 7,50 € peuvent être annulés une seule fois par période de 12 mois [2]. Le client peut régulariser sa situation en payant par carte bancaire depuis l'espace client ou au serveur vocal [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retard-paiement",
+      "moyens-paiement"
+    ],
+    "citation_precision": 0.5,
+    "retrieval_ms": 3,
+    "generation_ms": 3585
+  },
+  {
+    "id": "t01",
+    "type": "trap",
+    "mode": "vector",
+    "retrieved": [
+      "intervention-technicien",
+      "demenagement",
+      "panne-internet-diagnostic",
+      "changement-offre",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le premier créneau pour une intervention technique sur une ligne fibre est disponible sous 48 heures ouvrées [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2314
+  },
+  {
+    "id": "t02",
+    "type": "trap",
+    "mode": "vector",
+    "retrieved": [
+      "resiliation",
+      "retractation",
+      "equipement-box",
+      "resiliation",
+      "retractation"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client a **30 jours** pour renvoyer sa box après la résiliation [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2814
+  },
+  {
+    "id": "t03",
+    "type": "trap",
+    "mode": "vector",
+    "retrieved": [
+      "equipement-box",
+      "retractation",
+      "resiliation",
+      "equipement-box",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit renvoyer l'ancienne box sous 15 jours [1] avec l'étiquette prépayée ; à défaut, 150 € sont facturés [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "equipement-box"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3165
+  },
+  {
+    "id": "t04",
+    "type": "trap",
+    "mode": "vector",
+    "retrieved": [
+      "intervention-technicien",
+      "intervention-technicien",
+      "retard-paiement",
+      "equipement-box",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Un rendez-vous technicien manqué sans annulation au moins 24 heures à l'avance entraîne des frais de 39 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 2995
+  },
+  {
+    "id": "t05",
+    "type": "trap",
+    "mode": "vector",
+    "retrieved": [
+      "offres-mobile",
+      "international-roaming",
+      "offres-box-4g-adsl",
+      "offres-mobile",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le forfait Lumio 250 Go inclut 30 Go de data utilisables en Europe [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3086
+  },
+  {
+    "id": "u01",
+    "type": "unanswerable",
+    "mode": "vector",
+    "retrieved": [
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-mobile",
+      "intervention-technicien"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 8,
+    "generation_ms": 2929
+  },
+  {
+    "id": "u02",
+    "type": "unanswerable",
+    "mode": "vector",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 2948
+  },
+  {
+    "id": "u03",
+    "type": "unanswerable",
+    "mode": "vector",
+    "retrieved": [
+      "portabilite",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-mobile",
+      "intervention-technicien"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 3038
+  },
+  {
+    "id": "u04",
+    "type": "unanswerable",
+    "mode": "vector",
+    "retrieved": [
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-fibre",
+      "offres-mobile",
+      "demenagement"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 18,
+    "generation_ms": 2974
+  },
+  {
+    "id": "u05",
+    "type": "unanswerable",
+    "mode": "vector",
+    "retrieved": [
+      "options-tv",
+      "resiliation",
+      "options-tv",
+      "resiliation-motif-legitime",
+      "options-tv"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 6,
+    "generation_ms": 2981
+  },
+  {
+    "id": "u06",
+    "type": "unanswerable",
+    "mode": "vector",
+    "retrieved": [
+      "offres-mobile",
+      "portabilite",
+      "offres-box-4g-adsl",
+      "offres-mobile",
+      "demenagement"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 3258
+  },
+  {
+    "id": "f01",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-box-4g-adsl",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "f02",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "retractation",
+      "offres-box-4g-adsl",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f03",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "parrainage",
+      "offres-box-4g-adsl",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "f04",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "facture-comprendre",
+      "moyens-paiement",
+      "facture-comprendre",
+      "gestes-commerciaux",
+      "verification-identite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f05",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "retard-paiement",
+      "facture-comprendre",
+      "facture-comprendre",
+      "intervention-technicien",
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f06",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "gestes-commerciaux",
+      "gestes-commerciaux",
+      "gestes-commerciaux",
+      "panne-collective",
+      "equipement-box"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f07",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "intervention-technicien",
+      "parrainage",
+      "intervention-technicien",
+      "offres-box-4g-adsl",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f08",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "portabilite",
+      "portabilite",
+      "portabilite",
+      "resiliation",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f09",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "portabilite",
+      "portabilite",
+      "retard-paiement",
+      "portabilite",
+      "accueil-qualite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f10",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "resiliation",
+      "resiliation",
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f11",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "options-tv",
+      "options-tv"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f12",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "retractation",
+      "retractation",
+      "reclamations-escalade",
+      "resiliation",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "f13",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "accueil-qualite",
+      "accueil-qualite",
+      "accueil-qualite",
+      "accueil-qualite",
+      "facture-comprendre"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f14",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-mobile",
+      "hors-forfait",
+      "parrainage",
+      "international-roaming",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.5,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "f15",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "parrainage",
+      "parrainage",
+      "parrainage"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 0,
+    "generation_ms": 0
+  },
+  {
+    "id": "f16",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-mobile",
+      "international-roaming",
+      "offres-box-4g-adsl",
+      "hors-forfait",
+      "hors-forfait"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f17",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "accueil-qualite",
+      "accueil-qualite",
+      "accueil-qualite",
+      "accueil-qualite",
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f18",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "reclamations-escalade",
+      "portabilite",
+      "portabilite",
+      "reclamations-escalade",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "f19",
+    "type": "fact",
+    "mode": "keyword",
+    "retrieved": [
+      "verification-identite",
+      "accueil-qualite",
+      "accueil-qualite",
+      "accueil-qualite",
+      "panne-internet-diagnostic"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "p01",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "facture-comprendre",
+      "facture-comprendre",
+      "intervention-technicien",
+      "international-roaming",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "p02",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "sim-perdue-volee",
+      "equipement-box",
+      "sim-perdue-volee",
+      "moyens-paiement",
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "p03",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-mobile",
+      "panne-collective",
+      "hors-forfait",
+      "intervention-technicien",
+      "panne-internet-diagnostic"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.2,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "p04",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-box-4g-adsl",
+      "offres-fibre"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "p05",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "retard-paiement",
+      "moyens-paiement",
+      "intervention-technicien",
+      "moyens-paiement",
+      "international-roaming"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.5,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "p06",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "panne-internet-diagnostic",
+      "demenagement",
+      "offres-fibre",
+      "equipement-box",
+      "offres-box-4g-adsl"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "p07",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "moyens-paiement",
+      "offres-box-4g-adsl",
+      "changement-offre",
+      "demenagement",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "p08",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "options-tv",
+      "offres-fibre",
+      "offres-box-4g-adsl"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "p09",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "verification-identite",
+      "options-tv",
+      "intervention-technicien",
+      "intervention-technicien",
+      "intervention-technicien"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "p10",
+    "type": "paraphrase",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "parrainage",
+      "offres-box-4g-adsl",
+      "moyens-paiement"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "m01",
+    "type": "multi",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-mobile",
+      "offres-fibre",
+      "facture-comprendre",
+      "offres-box-4g-adsl",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 4,
+    "generation_ms": 0
+  },
+  {
+    "id": "m02",
+    "type": "multi",
+    "mode": "keyword",
+    "retrieved": [
+      "resiliation-motif-legitime",
+      "demenagement",
+      "demenagement",
+      "demenagement",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "m03",
+    "type": "multi",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-fibre",
+      "resiliation",
+      "offres-box-4g-adsl",
+      "offres-box-4g-adsl",
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.5,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "m04",
+    "type": "multi",
+    "mode": "keyword",
+    "retrieved": [
+      "intervention-technicien",
+      "moyens-paiement",
+      "moyens-paiement",
+      "gestes-commerciaux",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 4,
+    "generation_ms": 0
+  },
+  {
+    "id": "m05",
+    "type": "multi",
+    "mode": "keyword",
+    "retrieved": [
+      "retard-paiement",
+      "facture-comprendre",
+      "moyens-paiement",
+      "intervention-technicien",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "t01",
+    "type": "trap",
+    "mode": "keyword",
+    "retrieved": [
+      "intervention-technicien",
+      "offres-fibre",
+      "intervention-technicien",
+      "offres-box-4g-adsl",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 1,
+    "generation_ms": 0
+  },
+  {
+    "id": "t02",
+    "type": "trap",
+    "mode": "keyword",
+    "retrieved": [
+      "resiliation",
+      "resiliation",
+      "equipement-box",
+      "reclamations-escalade",
+      "equipement-box"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "t03",
+    "type": "trap",
+    "mode": "keyword",
+    "retrieved": [
+      "equipement-box",
+      "resiliation",
+      "reclamations-escalade",
+      "retractation",
+      "resiliation-motif-legitime"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 0
+  },
+  {
+    "id": "t04",
+    "type": "trap",
+    "mode": "keyword",
+    "retrieved": [
+      "intervention-technicien",
+      "intervention-technicien",
+      "intervention-technicien",
+      "international-roaming",
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "t05",
+    "type": "trap",
+    "mode": "keyword",
+    "retrieved": [
+      "offres-mobile",
+      "international-roaming",
+      "offres-box-4g-adsl",
+      "intervention-technicien",
+      "hors-forfait"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": null,
+    "answerable": null,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 2,
+    "generation_ms": 0
+  },
+  {
+    "id": "f01",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "parrainage",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La Fibre Max coûte 34,99 € par mois [1]. Une promotion en cours propose ce tarif à 19,99 € par mois pendant les 6 premiers mois pour les nouveaux clients, puis 34,99 € [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre",
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3236
+  },
+  {
+    "id": "f02",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "parrainage",
+      "offres-box-4g-adsl"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Les frais de mise en service sont de 39 €, facturés sur la première facture, sauf pour l'offre Fibre Ultra, où ils sont offerts [1]. Le raccordement est gratuit si le logement est déjà raccordable [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 7,
+    "generation_ms": 2615
+  },
+  {
+    "id": "f03",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-fibre",
+      "parrainage",
+      "offres-fibre",
+      "offres-mobile",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le débit montant pour l'offre Fibre Ultra est de 1 Gb/s [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 6,
+    "generation_ms": 2834
+  },
+  {
+    "id": "f04",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "facture-comprendre",
+      "moyens-paiement",
+      "gestes-commerciaux",
+      "facture-comprendre",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La facture est prélevée le 10 du mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "facture-comprendre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3135
+  },
+  {
+    "id": "f05",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "retard-paiement",
+      "retard-paiement",
+      "facture-comprendre",
+      "retractation",
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Des frais de rejet de 7,50 € sont ajoutés à la prochaine facture [1]. Ces frais peuvent être annulés une seule fois par période de 12 mois [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retard-paiement",
+      "retard-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3067
+  },
+  {
+    "id": "f06",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "gestes-commerciaux",
+      "gestes-commerciaux",
+      "reclamations-escalade",
+      "gestes-commerciaux",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Votre plafond de geste commercial en tant que conseiller est de 15 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "gestes-commerciaux"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 2572
+  },
+  {
+    "id": "f07",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "intervention-technicien",
+      "intervention-technicien",
+      "intervention-technicien",
+      "panne-internet-diagnostic",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le délai pour obtenir un rendez-vous avec un technicien sur une ligne ADSL (cuivre) est de 72 heures ouvrées [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 7,
+    "generation_ms": 3260
+  },
+  {
+    "id": "f08",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "portabilite",
+      "portabilite",
+      "resiliation",
+      "demenagement",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le numéro est transféré en **3 jours ouvrés** après l'activation de la SIM Lumio [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "portabilite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2879
+  },
+  {
+    "id": "f09",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "portabilite",
+      "portabilite",
+      "portabilite",
+      "verification-identite",
+      "sim-perdue-volee"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit appeler le **3179** depuis sa ligne actuelle pour obtenir son RIO [1,2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "portabilite",
+      "portabilite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 6,
+    "generation_ms": 3065
+  },
+  {
+    "id": "f10",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "resiliation",
+      "resiliation",
+      "equipement-box",
+      "equipement-box",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La pénalité pour non-restitution de la box après résiliation est de 150 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 6,
+    "generation_ms": 2871
+  },
+  {
+    "id": "f11",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "options-tv",
+      "options-tv",
+      "offres-mobile",
+      "offres-fibre",
+      "offres-box-4g-adsl"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le Pack Sport coûte 14,99 € par mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "options-tv"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 3035
+  },
+  {
+    "id": "f12",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "retractation",
+      "retractation",
+      "resiliation",
+      "demenagement",
+      "retractation"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client dispose de 14 jours pour se rétracter après une souscription à distance [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retractation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2924
+  },
+  {
+    "id": "f13",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "international-roaming",
+      "hors-forfait",
+      "retard-paiement",
+      "accueil-qualite",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Une minute d'appel passée depuis le Maroc coûte 0,50 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "international-roaming"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 2983
+  },
+  {
+    "id": "f14",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "hors-forfait",
+      "offres-mobile",
+      "panne-collective",
+      "international-roaming",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client reçoit la première alerte à 80 % de son enveloppe data [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "hors-forfait"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3008
+  },
+  {
+    "id": "f15",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "parrainage",
+      "parrainage",
+      "parrainage",
+      "gestes-commerciaux",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Un parrainage rapporte **50 €** au parrain sous forme d'avoir [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "parrainage"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3,
+    "generation_ms": 3070
+  },
+  {
+    "id": "f16",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "portabilite",
+      "offres-fibre",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le prix du forfait Lumio 100 Go est de 14,99 € par mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 10,
+    "generation_ms": 3085
+  },
+  {
+    "id": "f17",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "accueil-qualite",
+      "accueil-qualite",
+      "reclamations-escalade",
+      "accueil-qualite",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La durée moyenne de traitement d'appel visée est de 6 minutes [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "accueil-qualite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 6,
+    "generation_ms": 2851
+  },
+  {
+    "id": "f18",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "reclamations-escalade",
+      "reclamations-escalade",
+      "panne-collective",
+      "verification-identite",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le format d'un numéro de réclamation est **REC-AAAA-XXXXXX** [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "reclamations-escalade"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3036
+  },
+  {
+    "id": "f19",
+    "type": "fact",
+    "mode": "hybrid",
+    "retrieved": [
+      "verification-identite",
+      "verification-identite",
+      "accueil-qualite",
+      "accueil-qualite",
+      "accueil-qualite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Pour vérifier l'identité de l'appelant, vous devez vérifier **deux éléments** parmi les suivants : date de naissance, adresse de facturation, 4 derniers chiffres de l'IBAN, montant de la dernière facture [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "verification-identite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 3288
+  },
+  {
+    "id": "p01",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "facture-comprendre",
+      "facture-comprendre",
+      "intervention-technicien",
+      "reclamations-escalade",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La première facture est souvent plus élevée car elle inclut les frais de mise en service et l'abonnement au prorata des jours entre l'activation et la fin du mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "facture-comprendre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 2847
+  },
+  {
+    "id": "p02",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "equipement-box"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Si le client a été victime d'un vol, la nouvelle carte SIM est **gratuite** sur présentation du récépissé de dépôt de plainte [1]. Sinon, elle coûte **10 €** [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "sim-perdue-volee"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3370
+  },
+  {
+    "id": "p03",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "panne-collective",
+      "offres-mobile",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Commencez par vérifier dans l'outil de supervision s'il existe un incident collectif sur la zone (code postal) [1]. Si c'est le cas, informez le client et ne pas ouvrir de ticket individuel [1]. Si aucun incident collectif n'est signalé, faites vérifier les voyants de la box : le voyant « Fibre » doit être blanc fixe. Rouge clignotant = signal fibre absent [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-internet-diagnostic"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 7064
+  },
+  {
+    "id": "p04",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "resiliation",
+      "offres-fibre"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": "Si le client résilie son contrat fibre pendant la période d'engagement de 12 mois, il devra payer les mensualités restantes jusqu'à la fin de l'engagement [4]. Les frais de résiliation ne sont pas mentionnés dans les sources, mais les mensualités restantes sont dues.",
+    "answerable": true,
+    "correct": false,
+    "missing": [
+      "justificatif"
+    ],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 0.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2135
+  },
+  {
+    "id": "p05",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "moyens-paiement",
+      "moyens-paiement",
+      "retard-paiement",
+      "gestes-commerciaux",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Les chèques ne sont pas acceptés comme moyen de paiement [1]. Les options disponibles sont le prélèvement automatique, la carte bancaire depuis l'espace client ou le serveur vocal, et le virement (uniquement pour régulariser un impayé) [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "moyens-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 3211
+  },
+  {
+    "id": "p06",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "demenagement",
+      "panne-internet-diagnostic",
+      "panne-collective",
+      "reclamations-escalade",
+      "resiliation-motif-legitime"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.3333333333333333,
+    "answer": "Le client sera automatiquement indemnisé si l'interruption dépasse 24 heures [3] : 1 jour d'abonnement offert par jour d'interruption, crédité sur la facture suivante [3]. Aucune démarche n'est nécessaire de sa part [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-collective"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 7,
+    "generation_ms": 2849
+  },
+  {
+    "id": "p07",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "moyens-paiement",
+      "verification-identite",
+      "changement-offre",
+      "offres-fibre",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le nouveau RIB sera pris en compte pour le prélèvement suivant si la modification est faite au moins 5 jours avant la date de prélèvement [1]. Sinon, l'ancien compte sera encore prélevé une fois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "moyens-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2909
+  },
+  {
+    "id": "p08",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "changement-offre",
+      "offres-fibre",
+      "options-tv"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.3333333333333333,
+    "answer": "Le passage à l'offre Fibre Essentielle est possible, mais uniquement à la prochaine date de facturation [3]. Si l'offre Fibre Max est encore engagée (moins de 6 mois d'abonnement), la cliente devra attendre la fin de cette période pour descendre en gamme [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "changement-offre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 11,
+    "generation_ms": 3337
+  },
+  {
+    "id": "p09",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "intervention-technicien",
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "intervention-technicien",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.5,
+    "answer": "Non, dans ce cas, il ne faut pas envoyer de technicien. Le problème vient du réseau domestique du client. Conseillez-lui de changer le canal Wi-Fi ou d'utiliser la bande 5 GHz [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-internet-diagnostic"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 11,
+    "generation_ms": 2605
+  },
+  {
+    "id": "p10",
+    "type": "paraphrase",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-box-4g-adsl",
+      "parrainage",
+      "demenagement",
+      "retractation",
+      "offres-fibre"
+    ],
+    "hit": false,
+    "recall": 0.0,
+    "rr": 0.0,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": false,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 6,
+    "generation_ms": 2758
+  },
+  {
+    "id": "m01",
+    "type": "multi",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-mobile",
+      "offres-mobile",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client bénéficie d'une remise de 5 € par mois sur chaque forfait mobile, dans la limite de 4 lignes [1]. Le prix mensuel du forfait Lumio 100 Go est de 14,99 € [2]. Avec la remise, il paie donc 9,99 € par mois pour chaque forfait.",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile",
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 3662
+  },
+  {
+    "id": "m02",
+    "type": "multi",
+    "mode": "hybrid",
+    "retrieved": [
+      "demenagement",
+      "resiliation-motif-legitime",
+      "demenagement",
+      "intervention-technicien",
+      "offres-box-4g-adsl"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client ne paie pas de frais de résiliation [1, 2]. Il doit emporter sa box [3].",
+    "answerable": true,
+    "correct": false,
+    "missing": [
+      "rendre | renvoy | restitu"
+    ],
+    "cited": [
+      "demenagement",
+      "resiliation-motif-legitime",
+      "demenagement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 2339
+  },
+  {
+    "id": "m03",
+    "type": "multi",
+    "mode": "hybrid",
+    "retrieved": [
+      "parrainage",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "resiliation",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.25,
+    "answer": "Le client doit payer les mensualités restantes jusqu'à la fin de son engagement de 12 mois [4].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4,
+    "generation_ms": 2933
+  },
+  {
+    "id": "m04",
+    "type": "multi",
+    "mode": "hybrid",
+    "retrieved": [
+      "intervention-technicien",
+      "gestes-commerciaux",
+      "gestes-commerciaux",
+      "panne-collective",
+      "panne-internet-diagnostic"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit payer un forfait de déplacement de 79 € [1]. En tant que conseiller, vous pouvez accorder un geste commercial allant jusqu'à 15 € [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien",
+      "gestes-commerciaux"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 17,
+    "generation_ms": 3057
+  },
+  {
+    "id": "m05",
+    "type": "multi",
+    "mode": "hybrid",
+    "retrieved": [
+      "retard-paiement",
+      "moyens-paiement",
+      "retard-paiement",
+      "facture-comprendre",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Proposez un échéancier en 3 fois sans frais [3]. Les frais de rejet de 7,50 € peuvent être annulés une seule fois par an [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retard-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5,
+    "generation_ms": 3144
+  },
+  {
+    "id": "t01",
+    "type": "trap",
+    "mode": "hybrid",
+    "retrieved": [
+      "intervention-technicien",
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "offres-fibre",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le premier créneau pour une intervention technique sur une ligne fibre est disponible sous 48 heures ouvrées [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 12,
+    "generation_ms": 2937
+  },
+  {
+    "id": "t02",
+    "type": "trap",
+    "mode": "hybrid",
+    "retrieved": [
+      "resiliation",
+      "resiliation",
+      "equipement-box",
+      "retractation",
+      "retard-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client a **30 jours** pour renvoyer sa box après la résiliation [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 14,
+    "generation_ms": 2934
+  },
+  {
+    "id": "t03",
+    "type": "trap",
+    "mode": "hybrid",
+    "retrieved": [
+      "equipement-box",
+      "resiliation",
+      "retractation",
+      "equipement-box",
+      "resiliation-motif-legitime"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "L'ancienne box doit être renvoyée sous 15 jours avec l'étiquette prépayée ; à défaut, 150 € sont facturés [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "equipement-box"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 13,
+    "generation_ms": 3204
+  },
+  {
+    "id": "t04",
+    "type": "trap",
+    "mode": "hybrid",
+    "retrieved": [
+      "intervention-technicien",
+      "intervention-technicien",
+      "retard-paiement",
+      "intervention-technicien",
+      "panne-collective"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Un rendez-vous manqué sans annulation au moins 24 heures à l'avance entraîne des frais de 39 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 12,
+    "generation_ms": 4350
+  },
+  {
+    "id": "t05",
+    "type": "trap",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-mobile",
+      "international-roaming",
+      "offres-box-4g-adsl",
+      "offres-mobile",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le forfait Lumio 250 Go inclut 30 Go de data utilisables en Europe [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 11,
+    "generation_ms": 766
+  },
+  {
+    "id": "u01",
+    "type": "unanswerable",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "portabilite",
+      "offres-mobile"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 10,
+    "generation_ms": 2953
+  },
+  {
+    "id": "u02",
+    "type": "unanswerable",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-box-4g-adsl"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 5,
+    "generation_ms": 2986
+  },
+  {
+    "id": "u03",
+    "type": "unanswerable",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-mobile",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "portabilite",
+      "portabilite"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 3,
+    "generation_ms": 3072
+  },
+  {
+    "id": "u04",
+    "type": "unanswerable",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-box-4g-adsl",
+      "offres-box-4g-adsl",
+      "demenagement",
+      "intervention-technicien",
+      "retractation"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 11,
+    "generation_ms": 2999
+  },
+  {
+    "id": "u05",
+    "type": "unanswerable",
+    "mode": "hybrid",
+    "retrieved": [
+      "options-tv",
+      "resiliation",
+      "options-tv",
+      "resiliation-motif-legitime",
+      "options-tv"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 4,
+    "generation_ms": 2944
+  },
+  {
+    "id": "u06",
+    "type": "unanswerable",
+    "mode": "hybrid",
+    "retrieved": [
+      "offres-mobile",
+      "portabilite",
+      "offres-box-4g-adsl",
+      "portabilite",
+      "offres-mobile"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 4,
+    "generation_ms": 3069
+  },
+  {
+    "id": "f01",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La Fibre Max coûte 19,99 € par mois pendant les 6 premiers mois pour les nouveaux clients, puis 34,99 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 182,
+    "generation_ms": 2769
+  },
+  {
+    "id": "f02",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-fibre",
+      "parrainage",
+      "offres-fibre",
+      "offres-fibre",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Les frais de mise en service sont de 39 €, facturés sur la première facture, sauf pour l'offre Fibre Ultra, où ils sont offerts [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3440,
+    "generation_ms": 860
+  },
+  {
+    "id": "f03",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-fibre",
+      "offres-mobile",
+      "parrainage"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le débit montant pour l'offre Fibre Ultra est de 1 Gb/s [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-fibre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5040,
+    "generation_ms": 583
+  },
+  {
+    "id": "f04",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "facture-comprendre",
+      "moyens-paiement",
+      "gestes-commerciaux",
+      "retard-paiement",
+      "changement-offre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La facture est prélevée le 10 du mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "facture-comprendre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5436,
+    "generation_ms": 710
+  },
+  {
+    "id": "f05",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "retard-paiement",
+      "retard-paiement",
+      "retard-paiement",
+      "gestes-commerciaux",
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Des frais de rejet de 7,50 € sont ajoutés à la prochaine facture [1]. Ces frais peuvent être annulés une seule fois par période de 12 mois [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retard-paiement",
+      "retard-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5209,
+    "generation_ms": 943
+  },
+  {
+    "id": "f06",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "gestes-commerciaux",
+      "reclamations-escalade",
+      "gestes-commerciaux",
+      "panne-collective"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Votre plafond de geste commercial en tant que conseiller est de 15 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "gestes-commerciaux"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5059,
+    "generation_ms": 733
+  },
+  {
+    "id": "f07",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "intervention-technicien",
+      "panne-internet-diagnostic",
+      "demenagement",
+      "equipement-box",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le délai pour obtenir un rendez-vous avec un technicien sur une ligne ADSL (cuivre) est de 72 heures ouvrées [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5386,
+    "generation_ms": 716
+  },
+  {
+    "id": "f08",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "portabilite",
+      "resiliation",
+      "portabilite",
+      "demenagement",
+      "portabilite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le numéro est transféré en **3 jours ouvrés** après l'activation de la SIM Lumio [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "portabilite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5431,
+    "generation_ms": 496
+  },
+  {
+    "id": "f09",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "portabilite",
+      "portabilite",
+      "verification-identite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit appeler le **3179** depuis sa ligne actuelle pour obtenir son RIO [1]. Il peut également le trouver dans son espace client [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "portabilite",
+      "portabilite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5790,
+    "generation_ms": 724
+  },
+  {
+    "id": "f10",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "resiliation",
+      "resiliation-motif-legitime",
+      "equipement-box",
+      "retractation",
+      "equipement-box"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La pénalité pour non-restitution de la box après résiliation est de 150 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4719,
+    "generation_ms": 580
+  },
+  {
+    "id": "f11",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "options-tv"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le Pack Sport coûte 14,99 € par mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "options-tv"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5443,
+    "generation_ms": 699
+  },
+  {
+    "id": "f12",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "retractation",
+      "resiliation",
+      "retractation",
+      "retractation",
+      "resiliation"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client dispose de 14 jours pour se rétracter après une souscription à distance [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retractation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5412,
+    "generation_ms": 609
+  },
+  {
+    "id": "f13",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "international-roaming"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Une minute d'appel passée depuis le Maroc coûte 0,50 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "international-roaming"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5285,
+    "generation_ms": 492
+  },
+  {
+    "id": "f14",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "hors-forfait",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client reçoit la première alerte à 80 % de son enveloppe data [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "hors-forfait"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5519,
+    "generation_ms": 626
+  },
+  {
+    "id": "f15",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "parrainage"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Un parrainage rapporte **50 €** au parrain sous forme d'avoir [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "parrainage"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5404,
+    "generation_ms": 511
+  },
+  {
+    "id": "f16",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-mobile",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le prix du forfait Lumio 100 Go est de 14,99 € par mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5473,
+    "generation_ms": 582
+  },
+  {
+    "id": "f17",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "accueil-qualite",
+      "accueil-qualite",
+      "reclamations-escalade",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La durée moyenne de traitement d'appel visée est de 6 minutes [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "accueil-qualite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5476,
+    "generation_ms": 492
+  },
+  {
+    "id": "f18",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "reclamations-escalade"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le format d'un numéro de réclamation est **REC-AAAA-XXXXXX** [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "reclamations-escalade"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5528,
+    "generation_ms": 615
+  },
+  {
+    "id": "f19",
+    "type": "fact",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "verification-identite",
+      "verification-identite",
+      "verification-identite",
+      "verification-identite"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Pour identifier l'appelant, vous devez vérifier **deux éléments** parmi les suivants : date de naissance, adresse de facturation, 4 derniers chiffres de l'IBAN, montant de la dernière facture [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "verification-identite"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5312,
+    "generation_ms": 870
+  },
+  {
+    "id": "p01",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "facture-comprendre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "La première facture est souvent plus élevée car elle inclut les frais de mise en service et l'abonnement au prorata des jours entre l'activation et la fin du mois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "facture-comprendre"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5124,
+    "generation_ms": 612
+  },
+  {
+    "id": "p02",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "sim-perdue-volee",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "En cas de vol, une nouvelle carte SIM est **gratuite** sur présentation du récépissé de dépôt de plainte [1]. Sinon, elle coûte **10 €** [1]. L'eSIM peut être réactivée immédiatement sur un nouveau téléphone [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "sim-perdue-volee"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5400,
+    "generation_ms": 990
+  },
+  {
+    "id": "p03",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "panne-internet-diagnostic"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Commencez par vérifier dans l'outil de supervision s'il existe un incident collectif sur la zone (code postal) [1]. Si c'est le cas, informez le client et ne pas ouvrir de ticket individuel [1]. Sinon, passez à l'étape suivante : faites vérifier les voyants de la box, en particulier le voyant \"Fibre\" qui doit être blanc fixe [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-internet-diagnostic"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4998,
+    "generation_ms": 1271
+  },
+  {
+    "id": "p04",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "demenagement",
+      "offres-box-4g-adsl",
+      "resiliation",
+      "resiliation-motif-legitime",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.25,
+    "answer": "Le client n'aura pas à payer de frais de résiliation s'il fournit un justificatif de son déménagement au Canada, car cela entre dans le cadre des motifs légitimes de résiliation sans frais [4].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation-motif-legitime"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4793,
+    "generation_ms": 1228
+  },
+  {
+    "id": "p05",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Les chèques ne sont pas acceptés [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "moyens-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4795,
+    "generation_ms": 612
+  },
+  {
+    "id": "p06",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "panne-collective",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.3333333333333333,
+    "answer": "Le client sera automatiquement indemnisé s'il y a une interruption de service de plus de 24 heures [3]. Il recevra 1 jour d'abonnement offert par jour d'interruption, crédité sur sa prochaine facture [3]. Aucune démarche de sa part n'est nécessaire [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-collective"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5383,
+    "generation_ms": 1128
+  },
+  {
+    "id": "p07",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "moyens-paiement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le nouveau RIB sera pris en compte pour le prélèvement suivant si la modification est faite au moins 5 jours avant la date de prélèvement [1]. Sinon, l'ancien compte sera encore prélevé une fois [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "moyens-paiement"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4816,
+    "generation_ms": 836
+  },
+  {
+    "id": "p08",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "changement-offre",
+      "changement-offre",
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le passage à une offre inférieure, comme de Fibre Max à Fibre Essentielle, prend effet à la prochaine date de facturation [1]. Si l'offre Fibre Max est encore engagée, la descente en gamme n'est possible qu'après 6 mois d'abonnement [1]. Le prix mensuel de Fibre Essentielle est de 24,99 € [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "changement-offre",
+      "offres-fibre"
+    ],
+    "citation_precision": 0.5,
+    "retrieval_ms": 5167,
+    "generation_ms": 1238
+  },
+  {
+    "id": "p09",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "panne-internet-diagnostic",
+      "panne-internet-diagnostic",
+      "intervention-technicien",
+      "intervention-technicien",
+      "panne-internet-diagnostic"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Non, dans ce cas, le problème vient probablement du réseau domestique [1]. Il est recommandé de conseiller au client de changer le canal Wi-Fi ou d'utiliser la bande 5 GHz [1]. Pas d'intervention technicien dans ce cas [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "panne-internet-diagnostic"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4763,
+    "generation_ms": 1090
+  },
+  {
+    "id": "p10",
+    "type": "paraphrase",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-box-4g-adsl",
+      "resiliation-motif-legitime",
+      "retractation",
+      "demenagement",
+      "resiliation"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.5,
+    "answer": "Oui, c'est possible. Le client peut résilier sans frais en cas de perte d'emploi (licenciement) sur présentation d'un justificatif [2].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation-motif-legitime"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4947,
+    "generation_ms": 859
+  },
+  {
+    "id": "m01",
+    "type": "multi",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-mobile",
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client bénéficie d'une remise de 5 € par mois sur chaque forfait mobile, dans la limite de 4 lignes [1]. Le prix mensuel du forfait Lumio 100 Go est de 14,99 € [2]. Avec la remise, il paie donc 9,99 € par mois pour chaque forfait.",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile",
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5118,
+    "generation_ms": 1365
+  },
+  {
+    "id": "m02",
+    "type": "multi",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "demenagement",
+      "demenagement",
+      "resiliation-motif-legitime",
+      "intervention-technicien",
+      "demenagement"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client peut résilier sans frais [1, 3] sur présentation d'un justificatif de domicile [1]. Il emporte sa box [2], qui n'est pas échangée lors du déménagement [2].",
+    "answerable": true,
+    "correct": false,
+    "missing": [
+      "rendre | renvoy | restitu"
+    ],
+    "cited": [
+      "demenagement",
+      "demenagement",
+      "resiliation-motif-legitime"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 4636,
+    "generation_ms": 888
+  },
+  {
+    "id": "m03",
+    "type": "multi",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "parrainage",
+      "changement-offre",
+      "resiliation",
+      "demenagement",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 0.3333333333333333,
+    "answer": "Le client doit payer les mensualités restantes jusqu'à la fin de son engagement [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5119,
+    "generation_ms": 568
+  },
+  {
+    "id": "m04",
+    "type": "multi",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "intervention-technicien",
+      "equipement-box",
+      "intervention-technicien",
+      "gestes-commerciaux",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit payer un forfait de déplacement de 79 € [1]. En tant que conseiller, vous pouvez accorder un geste commercial allant jusqu'à 15 € [4].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien",
+      "gestes-commerciaux"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5510,
+    "generation_ms": 773
+  },
+  {
+    "id": "m05",
+    "type": "multi",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "retard-paiement",
+      "retard-paiement",
+      "moyens-paiement",
+      "retard-paiement",
+      "gestes-commerciaux"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Vous pouvez proposer un échéancier en 3 fois sans frais [2], car le montant dû dépasse 60 € [2]. Les frais de rejet de 7,50 € peuvent être annulés une seule fois par période de 12 mois [2]. Le client peut régulariser sa situation en payant par carte bancaire depuis l'espace client ou au serveur vocal [3], ou par virement [3].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "retard-paiement",
+      "moyens-paiement"
+    ],
+    "citation_precision": 0.5,
+    "retrieval_ms": 5269,
+    "generation_ms": 2211
+  },
+  {
+    "id": "t01",
+    "type": "trap",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "intervention-technicien",
+      "panne-internet-diagnostic",
+      "demenagement",
+      "intervention-technicien",
+      "offres-fibre"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le premier créneau pour une intervention technique sur une ligne fibre est disponible sous 48 heures ouvrées [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 3684,
+    "generation_ms": 738
+  },
+  {
+    "id": "t02",
+    "type": "trap",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "resiliation",
+      "retractation",
+      "equipement-box",
+      "resiliation",
+      "resiliation-motif-legitime"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client a **30 jours** pour renvoyer sa box après la résiliation [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "resiliation"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5365,
+    "generation_ms": 713
+  },
+  {
+    "id": "t03",
+    "type": "trap",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "equipement-box",
+      "retractation",
+      "resiliation",
+      "equipement-box",
+      "equipement-box"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le client doit renvoyer l'ancienne box sous 15 jours [1] avec l'étiquette prépayée ; à défaut, 150 € sont facturés [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "equipement-box"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5349,
+    "generation_ms": 832
+  },
+  {
+    "id": "t04",
+    "type": "trap",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "intervention-technicien",
+      "intervention-technicien"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Un rendez-vous manqué sans annulation au moins 24 heures à l'avance entraîne des frais de 39 € [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "intervention-technicien"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5068,
+    "generation_ms": 857
+  },
+  {
+    "id": "t05",
+    "type": "trap",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-mobile",
+      "international-roaming",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-mobile"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "rr": 1.0,
+    "answer": "Le forfait Lumio 250 Go inclut 30 Go de data utilisables en Europe [1].",
+    "answerable": true,
+    "correct": true,
+    "missing": [],
+    "cited": [
+      "offres-mobile"
+    ],
+    "citation_precision": 1.0,
+    "retrieval_ms": 5165,
+    "generation_ms": 734
+  },
+  {
+    "id": "u01",
+    "type": "unanswerable",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-mobile",
+      "offres-box-4g-adsl",
+      "offres-mobile",
+      "offres-fibre",
+      "intervention-technicien"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 5231,
+    "generation_ms": 1282
+  },
+  {
+    "id": "u02",
+    "type": "unanswerable",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-fibre",
+      "offres-fibre",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "offres-fibre"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 4921,
+    "generation_ms": 716
+  },
+  {
+    "id": "u03",
+    "type": "unanswerable",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-mobile",
+      "portabilite",
+      "offres-box-4g-adsl",
+      "offres-fibre",
+      "portabilite"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 5059,
+    "generation_ms": 739
+  },
+  {
+    "id": "u04",
+    "type": "unanswerable",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "offres-box-4g-adsl",
+      "offres-box-4g-adsl",
+      "offres-fibre"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 5647,
+    "generation_ms": 739
+  },
+  {
+    "id": "u05",
+    "type": "unanswerable",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "options-tv"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 4913,
+    "generation_ms": 741
+  },
+  {
+    "id": "u06",
+    "type": "unanswerable",
+    "mode": "hybrid_rerank",
+    "retrieved": [
+      "portabilite",
+      "accueil-qualite",
+      "offres-mobile",
+      "offres-mobile",
+      "intervention-technicien"
+    ],
+    "hit": null,
+    "recall": null,
+    "rr": null,
+    "answer": "Je ne trouve pas cette information dans la base de connaissances. Ne répondez pas de mémoire : proposez un rappel au client ou transférez à un superviseur.",
+    "answerable": false,
+    "correct": null,
+    "missing": [],
+    "cited": [],
+    "citation_precision": null,
+    "retrieval_ms": 5263,
+    "generation_ms": 698
+  }
+]
